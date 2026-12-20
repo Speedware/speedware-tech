@@ -406,7 +406,7 @@ button.btn-primary { color: #fff; }
 .slides-dot::before, .slides-progress { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 4px; border-radius: 2px; background: currentColor; }
 .slides-dot::before { opacity: 0.28; }
 .slides-progress { transform-origin: left; animation: slide-progress 30s linear both; }
-.paused .slides-progress { animation-play-state: paused; }
+.paused .slides-progress, .paused .boot-timer::after { animation-play-state: paused; }
 .slides-pause { width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; margin-left: 4px; padding: 0; border: none; background: none; color: inherit; cursor: pointer; }
 .slides-pause::before { content: ""; width: 10px; height: 12px; border: solid currentColor; border-width: 0 3px; }
 .slides-pause.stopped::before { width: 0; height: 0; border-width: 6px 0 6px 11px; border-color: transparent transparent transparent currentColor; }
@@ -796,6 +796,8 @@ button.btn-primary { color: #fff; }
 .boot-active { background: #ff7a1a; color: #100f2a; }
 .boot-timer { position: relative; width: 100%; max-width: 340px; height: 4px; border-radius: 2px; background: #2b2a52; overflow: hidden; }
 .boot-timer::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #ff7a1a, #ffd84a); transform-origin: left; animation: boot-timer 30s linear infinite; }
+.slide .boot-timer::after { animation-iteration-count: 1; }
+.slide:not(.active) .boot-timer::after { animation: none; }
 
 @keyframes boot-timer {
   from { transform: scaleX(0); }
