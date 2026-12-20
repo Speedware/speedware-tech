@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "home": { "title": "Speedware: Entwicklung, Lösungen für Unternehmen und 3D-Druck", "description": "Speedware entwickelt Anyscreen Digital Signage, den Web-Kiosk Fenestra und weitere Dienste. Entwicklung nach Auftrag und 3D-Druck auf Bambu Lab." },
+    "products": { "title": "Produkte für Unternehmen und Alltag", "description": "Produkte von Speedware: Digital Signage, Web-Kiosk, persönliche Finanzen, Stundenplan im Kalender und Windows-Werkzeuge." },
+    "anyscreen": { "title": "Anyscreen: On-Premise Digital Signage", "description": "Anyscreen ist Digital Signage auf dem eigenen Server: Webpanel, Playlists, Zeitpläne, Player für Android TV und Browser." },
+    "fenestra": { "title": "Fenestra: Linux-Web-Kiosk als Live-USB", "description": "Fenestra ist ein Live-USB-System für Web-Kioske: ISO herunterladen, auf den USB-Stick schreiben und die eigene Website im Vollbild zeigen." },
+    "software": { "title": "Software für die Arbeit: Downloads", "description": "Download von Tandem, Scrlog, dem Anyscreen-Player, dem Fenestra-Image und weiteren Programmen für die Arbeit." },
+    "blog": { "title": "Blog", "description": "Der Speedware-Blog: Analysen und Anleitungen aus der Praxis." },
+    "services": { "title": "Entwicklung nach Auftrag und 3D-Druck", "description": "Websites, Apps und Bots nach Auftrag. 3D-Modellierung und Druck von Teilen auf Bambu Lab Druckern." },
+    "notFound": { "title": "Seite nicht gefunden", "description": "" }
+  },
+  "date": { "pattern": "{day}. {month} {year}", "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"] },
+  "units": ["B", "KB", "MB", "GB"],
+  "nav": {
+    "banner": "Ankündigung",
+    "label": "Hauptnavigation", "menu": "Menü", "language": "Sprache",
+    "products": "Produkte", "software": "Software", "blog": "Blog", "services": "Leistungen",
+    "allProducts": "Alle Produkte", "allSoftware": "Gesamte Software", "allServices": "Alle Leistungen",
+    "noPosts": "Noch keine Artikel"
+  },
+  "badges": { "partner": "Partner", "restart": "Neustart läuft", "soon": "Bald" },
+  "groups": { "personal": "Persönlich", "b2b": "B2B", "utils": "Werkzeuge" },
+  "products": {
+    "finman": { "name": "Finman", "tagline": "Persönliche Finanzen", "text": "Verwaltung persönlicher Finanzen mit Konten, Kategorien und einem Dashboard mit Diagrammen." },
+    "nextgate": { "name": "NextGate", "tagline": "Servernetz", "text": "Eigenes Servernetz in mehreren Ländern für eine schnelle und stabile Verbindung." },
+    "mobility": { "name": "Mobility", "tagline": "Bike-Verleih für Kuriere", "text": "Kurier-App für gemietete Bikes mit Wartungsanfragen und Fahrtenverlauf." },
+    "mate": { "name": "Mate", "tagline": "Persönlicher KI-Assistent", "text": "Persönlicher KI-Assistent auf Ihrem iPhone, Ihrer Apple Watch und im Browser." },
+    "swid": { "name": "SW ID", "tagline": "Ein Konto für Speedware", "text": "Ein Konto für alle Dienste von Speedware mit bequemer Anmeldung." },
+    "anyscreen": { "name": "Anyscreen", "tagline": "Digital Signage", "text": "On-Premise Digital Signage: Server und Daten gehören Ihnen, gesteuert wird im Webpanel, mit Playern für Android TV und Browser." },
+    "tandem": { "name": "Tandem", "tagline": "Ein Fenster auf dem zweiten Monitor", "text": "Spiegelt ein Programmfenster unter Windows bequem auf den zweiten Monitor." },
+    "fenestra": { "name": "Fenestra", "tagline": "Web-Kiosk unter Linux", "text": "Schlankes Live-USB-System für Web-Kioske auf Debian-Basis." },
+    "calsync": { "name": "Calsync", "tagline": "Stundenplan im Kalender", "text": "Ein Dienst für Studierende der SPbUTUE in St. Petersburg, der den Stundenplan im Kalender anzeigt." },
+    "scrlog": { "name": "Scrlog", "tagline": "Bildschirmaufnahme nach Zeitplan", "text": "Bildschirmaufnahme nach Zeitplan für Windows." },
+    "open": "{name} öffnen"
+  },
+  "services": {
+    "development": { "name": "Entwicklung", "text": "Websites, Dienste, Apps und Bots" },
+    "printing": { "name": "3D-Druck und Modellierung", "text": "Von der Skizze zum fertigen Teil" }
+  },
+  "home": {
+    "heroStart": "Wir bauen", "heroWords": ["Dienste", "Produkte", "Apps", "Lösungen", "Plattformen", "Werkzeuge", "Automationen"], "heroEnd": "— Komplexes wird einfach.",
+    "lead": "Lösungen für Unternehmen und Menschen, ein eigener Blog, Entwicklungsleistungen und vieles mehr.",
+    "pause": "Wechsel anhalten", "resume": "Wechsel fortsetzen", "slides": "Banner",
+    "featured": "Projekte, auf die wir stolz sind",
+    "calsync": { "title": "Der SPbUTUE-Stundenplan in Ihrem Kalender", "text": "Gruppe eingeben und per Link abonnieren: Die Kurse erscheinen im Kalender auf Handy und Computer und bleiben aktuell." }
+  },
+  "productsPage": { "title": "Eigene Entwicklungen", "lead": "Dienste für den persönlichen Gebrauch, Lösungen für Unternehmen und Werkzeuge für jeden Tag. Die meisten sind Open Source." },
+  "productPages": {
+    "features": "Funktionen",
+    "panel": "Bedienpanel",
+    "start": "So geht es los",
+    "discuss": "Einsatz besprechen",
+    "player": "Player für Android TV",
+    "more": "Mehr über {name}",
+    "download": "ISO herunterladen",
+    "build": "Image aus dem Quellcode bauen",
+    "anyscreen": {
+      "title": "Digital Signage",
+      "lead": "Steuern Sie die Inhalte Ihrer Bildschirme über ein Webpanel. Betreiben Sie das Projekt auf Ihrem eigenen Server, damit Ihre Daten vollständig vertraulich bleiben.",
+      "features": [
+        {"title": "Beliebige Inhalte", "text": "Videos, Bilder und Websites, auch Dashboards aus Yandex DataLens. Seiten aktualisieren sich im gewählten Abstand selbst."},
+        {"title": "Playlists", "text": "Inhalte in Reihenfolge bringen und festlegen, wie viele Sekunden jeder läuft."},
+        {"title": "Zeitpläne", "text": "Anzeige nach Wochentag, Uhrzeit und Datum für eine Gruppe oder einen einzelnen Bildschirm."},
+        {"title": "Läuft ohne Internet", "text": "Der Player für Android TV speichert Inhalte auf dem Gerät und spielt bei Verbindungsausfall nach Plan weiter."},
+        {"title": "Bildschirme im Blick", "text": "Das Panel zeigt, welcher Bildschirm online ist und was gerade läuft."},
+        {"title": "On-Premise", "text": "Das System läuft auf Ihrem Server, Inhalte und Einstellungen bleiben bei Ihnen. Per Sicherung lässt sich alles auf einen anderen Server umziehen."}
+      ],
+      "shots": [
+        "Alle Bildschirme mit Live-Vorschau",
+        "Playlist mit Dauer für jeden Inhalt",
+        "Zeitpläne für Bildschirmgruppen"
+      ],
+      "steps": [
+        {"title": "Server installieren", "text": "Ein Befehl richtet alles ein, fragt nach der Domain und stellt ein Zertifikat aus."},
+        {"title": "Bildschirm verbinden", "text": "Player auf Android TV oder im Browser öffnen und den angezeigten Code im Panel eingeben."},
+        {"title": "Inhalte hinzufügen", "text": "Dateien oder Links hinzufügen und wählen, was wann gezeigt wird."}
+      ]
+    },
+    "fenestra": {
+      "title": "Eine schlanke Web-Kiosk-Distribution",
+      "lead": "Ein Live-USB-System auf Debian-Basis, das einen gewöhnlichen Computer in einen Kiosk mit Ihrer Website verwandelt.",
+      "features": [
+        {"title": "Läuft vom USB-Stick", "text": "Das System startet direkt von USB. Auf der Festplatte muss nichts installiert werden."},
+        {"title": "Nur Ihre Website", "text": "Chromium läuft im Vollbild, ohne Desktop und Leisten. Schließt sich der Browser, startet er neu."},
+        {"title": "Zurück zur Startseite", "text": "Wird der Kiosk nicht benutzt, öffnet er nach der eingestellten Zeit wieder die Startseite."},
+        {"title": "Überwachung", "text": "Der Kiosk meldet Uptime Kuma regelmäßig, dass er läuft. Bleibt das Signal aus, kommt eine Benachrichtigung."},
+        {"title": "Jede Ausrichtung", "text": "Vier Bildschirmpositionen. Die Touch-Eingabe dreht sich mit dem Bild."},
+        {"title": "Einstellungen bleiben", "text": "Sie liegen auf einer eigenen Partition des USB-Sticks und überstehen einen Neustart."}
+      ],
+      "setup": {"title": "Einrichtung direkt am Bildschirm", "text": "Nach dem Einschalten startet der Kiosk in 30 Sekunden von selbst. Der Punkt Setup öffnet einen Assistenten für:", "list": ["Adresse der Website", "Leerlaufzeit bis zur Rückkehr auf die Startseite", "Ausrichtung des Bildschirms", "Link für die Überwachung"]},
+      "steps": [
+        {"title": "ISO herunterladen", "text": "Das Image ist für Computer mit x86-64-Prozessor."},
+        {"title": "Auf USB-Stick schreiben", "text": "Mit balenaEtcher oder Rufus und einem Stick ab 8 GB."},
+        {"title": "Kiosk einschalten", "text": "Beim ersten Start richtet er die Partition für Einstellungen selbst ein."}
+      ]
+    }
+  },
+  "softwarePage": { "title": "Programme für die Arbeit", "own": "Speedware-Apps", "lead": "Die Dateien werden von unserem Server oder von der Website des Herstellers geladen.", "categories": "Kategorien", "download": "Herunterladen", "site": "Website des Herstellers", "empty": "Dieser Bereich wird gerade gefüllt" },
+  "blogPage": { "title": "Artikel", "lead": "Analysen und Anleitungen aus der Praxis.", "read": "Lesen" },
+  "post": { "back": "Blog", "toc": "Inhalt", "minutes": "{n} Min.", "draft": "Entwurf", "edit": "Bearbeiten", "copy": "Kopieren", "copied": "Kopiert", "copyFailed": "Fehlgeschlagen", "russian": "Artikel erscheinen auf Russisch.", "translated": "Automatisch übersetzt. Der Originalartikel ist auf Russisch." },
+  "servicesPage": {
+    "title": "Wir helfen gern", "lead": "Schreiben Sie uns kurz, worum es geht. Dann besprechen wir Umfang, Termin und Kosten.",
+    "devText": "Wir bauen, was wir selbst nutzen. Einen kleinen Bot oder einen vollwertigen Dienst mit App und Verwaltungsoberfläche.",
+    "devList": ["Websites und Webdienste", "Apps für iOS, Android TV und Windows", "Telegram-Bots", "Kioske und digitale Anzeigen", "Bereitstellung auf Ihrem Server"],
+    "devButton": "Entwicklung besprechen", "devSubject": "Entwicklung", "codeIdea": "Ihre", "codeDone": "✓ in Produktion",
+    "printText": "Wir erstellen ein Modell nach Zeichnung, Skizze oder Muster und drucken das Teil auf Geräten von Bambu Lab.",
+    "printList": ["Elektronikgehäuse und Halterungen", "Ersatz für defekte Teile", "Prototypen und Modelle", "Druck nach fertigem Modell"],
+    "photo": "Foto", "printButton": "3D-Druck besprechen", "printSubject": "3D-Druck"
+  },
+  "aboutPage": {
+    "title": "Wer wir sind", "lead": "ist ein unabhängiges Technologieprojekt, das digitale Produkte, Software und IT-Lösungen für unterschiedliche Aufgaben vereint. Wir entwickeln, starten und betreuen alle Bereiche selbst.",
+    "cards": [
+      { "title": "Offene Entwicklung", "text": "Wir glauben an die Stärke der Open-Source-Gemeinschaft. Deshalb sind die meisten unserer Projekte quelloffen." },
+      { "title": "Solide Technik", "text": "Hinter dem minimalistischen Design stehen eine durchdachte Architektur und moderne Technik. Werkzeuge wählen wir passend zur konkreten Aufgabe." },
+      { "title": "Einfach und zuverlässig", "text": "Produkte für Menschen, nicht fürs Abhaken. Jede unserer Entwicklungen deckt einen echten Bedarf und bleibt dabei intuitiv bedienbar." }
+    ]
+  },
+  "footer": { "map": "Seitenübersicht", "contacts": "Kontakt", "mail": "E-Mail", "setka": "Setka", "status": "Status", "discuss": "Projekt besprechen", "in": "per", "qr": "QR-Code für Telegram" },
+  "notFound": { "title": "Wir waren das nicht.", "text": "Die Seite ist umgezogen oder hat nie existiert. Prüfen Sie die Adresse oder kehren Sie zur Startseite zurück.", "home": "Zur Startseite" },
+  "error": { "text": "Die Daten konnten nicht geladen werden.", "retry": "Erneut versuchen" },
+  "preview": {
+    "countries": { "RU": "Russland", "FI": "Finnland", "PL": "Polen", "DE": "Deutschland", "NL": "Niederlande", "ES": "Spanien", "AE": "VAE", "US": "USA", "JP": "Japan" },
+    "balance": "Guthaben", "income": "Einnahmen", "expenses": "Ausgaben", "servers": "Server",
+    "pairing": "Code im Verwaltungspanel eingeben", "expires": "Code gültig für",
+    "recording": "Hört zu", "reminder": "Erinnerung", "event": "Termin", "note": "Notiz",
+    "reminderText": "Werkstatt anrufen", "reminderWhen": "Morgen, 10:00", "eventText": "Call mit dem Team", "eventWhen": "Fr, 15:30", "noteText": "Strategie 2027",
+    "signIn": "Anmeldung bei Finman", "signInWith": "Mit SW ID anmelden", "oneAccount": "Ein Konto", "signedIn": "Angemeldet",
+    "kiosk": "Kiosk · Foyer", "screen": "Bildschirm", "portrait": "Hochformat", "refresh": "Neuladen", "refreshValue": "10 Min.", "heartbeatValue": "60 s",
+    "schedule": "Zeitplan", "scheduleValue": "Mo–Fr, 09:00–18:00", "keep": "Aufbewahrung", "keepValue": "30 Tage", "live": "läuft", "copying": "Kopieren nach"
+  },
+  "phrases": [
+    "this is fine", "fragwürdig, aber okay", "er war einer aus der Tech-Welt, der Code liebte", "alles wird gut, schlimmstenfalls eben nicht",
+    "niemand hat gesagt, dass es leicht wird", "verschiebe nichts auf morgen, was du auch einfach lassen kannst", "morgen kommt nie", "warum machen wir das eigentlich?",
+    "solange es läuft, lieber nicht anfassen", "gute Menschen sind selten, passt auf mich auf", "mache ich in einer Stunde, irgendwann diese Woche", "läuft und Punkt",
+    "eine Sache von 5 Minuten", "nichts verstanden, aber sehr interessant", "wir wissen nicht, was das ist", "kein Bug, sondern ein Feature", "für Geld? ja",
+    "gib dir den Rat selbst", "das wurde gestern gebraucht", "das Problem liegt nicht auf unserer Seite", "ich habe die Woche überstanden, aber die nächste hat begonnen",
+    "gefällt mir nicht", "die Deadline war gestern", "morgen ist schon zu spät", "wir probieren alles durch, bis es läuft", "ich darf das",
+    "alles super, aber bitte noch mal neu", "verschwenden Sie nicht meine Zeit", "der Kluge lernt gern, der Dumme belehrt gern", "Korinthenkacker", "alle verstehen alles",
+    "kann ich mir leisten", "wir waren das nicht", "schimpft nicht auf Faule, sie haben nichts getan", "nicht denken, machen", "no bugs — no drama",
+    "ich habe aus Fehlern gelernt, der nächste wird fatal", "was zu beweisen war", "Schweigen ist mir lieber als Small Talk", "das repariere ich später",
+    "not today", "weithin bekannt in engen Kreisen", "irgendwie zusammengebaut und ab in Produktion", "so funktioniert das nicht", "ich habe Sie gehört", "es läuft!",
+    "ich streite nicht, ich erkläre nur, warum ich recht habe", "mal sehen, wie lange ich durchhalte", "ein Problem gelöst und sieben neue bekommen", "in Arbeit",
+    "perfekt und pünktlich geht nicht", "nicht müde, sondern beim professionellen Burnout-Test", "mir ist diese Welt völlig klar"
+  ]
+}

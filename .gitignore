@@ -3,3 +3,9 @@ Thumbs.db
 .vscode/
 .idea/
 *.log
+node_modules/
+data/
+.env
+web/dist/
+backups/
+DEPLOY.md

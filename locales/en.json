@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "home": { "title": "Speedware: development, business products and 3D printing", "description": "Speedware builds Anyscreen digital signage, the Fenestra web kiosk and other services. Custom development and 3D printing on Bambu Lab equipment." },
+    "products": { "title": "Products for business and everyday tasks", "description": "Speedware products: digital signage, a web kiosk, personal finance, timetable sync and Windows utilities." },
+    "anyscreen": { "title": "Anyscreen: on-premise digital signage", "description": "Anyscreen is digital signage on your own server: web panel, playlists, schedules, players for Android TV and the browser." },
+    "fenestra": { "title": "Fenestra: Linux web kiosk on a live USB", "description": "Fenestra is a live USB system for web kiosks: download the ISO, write it to a USB stick and show your website full screen. Includes monitoring." },
+    "software": { "title": "Software for work: downloads", "description": "Download Tandem, Scrlog, the Anyscreen player, the Fenestra image and other software for work." },
+    "blog": { "title": "Blog", "description": "The Speedware blog: hands-on breakdowns and how-tos." },
+    "services": { "title": "Custom development and 3D printing", "description": "Websites, apps and bots built to order. 3D modelling and printing of parts on Bambu Lab printers." },
+    "notFound": { "title": "Page not found", "description": "" }
+  },
+  "date": { "pattern": "{day} {month} {year}", "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] },
+  "units": ["B", "KB", "MB", "GB"],
+  "nav": {
+    "banner": "Announcement",
+    "label": "Main navigation", "menu": "Menu", "language": "Language",
+    "products": "Products", "software": "Software", "blog": "Blog", "services": "Services",
+    "allProducts": "All products", "allSoftware": "All software", "allServices": "All services",
+    "noPosts": "No articles yet"
+  },
+  "badges": { "partner": "Partner", "restart": "Relaunching", "soon": "Soon" },
+  "groups": { "personal": "Personal", "b2b": "B2B", "utils": "Utilities" },
+  "products": {
+    "finman": { "name": "Finman", "tagline": "Personal finance", "text": "A personal finance manager with accounts, categories and a dashboard with charts." },
+    "nextgate": { "name": "NextGate", "tagline": "Server network", "text": "Our own network of servers in several countries for a fast and stable connection." },
+    "mobility": { "name": "Mobility", "tagline": "Bike rental for couriers", "text": "A bike rental app for couriers with maintenance requests and ride history." },
+    "mate": { "name": "Mate", "tagline": "Personal AI assistant", "text": "A personal AI assistant on your iPhone, on your Apple Watch and in the browser." },
+    "swid": { "name": "SW ID", "tagline": "One Speedware account", "text": "A single account for all Speedware services with convenient sign-in." },
+    "anyscreen": { "name": "Anyscreen", "tagline": "Digital signage", "text": "On-premise digital signage: the server and data are yours, control is in a web panel, with players for Android TV and the browser." },
+    "tandem": { "name": "Tandem", "tagline": "A window on your second monitor", "text": "An easy way to mirror an application window to a second monitor on Windows." },
+    "fenestra": { "name": "Fenestra", "tagline": "Linux web kiosk", "text": "A lightweight live USB system for web kiosks, based on Debian." },
+    "calsync": { "name": "Calsync", "tagline": "Timetable in your calendar", "text": "A service for students of SPbUTUE in St. Petersburg that shows the timetable in your calendar." },
+    "scrlog": { "name": "Scrlog", "tagline": "Scheduled screen recording", "text": "Scheduled screen recording for Windows." },
+    "open": "Open {name}"
+  },
+  "services": {
+    "development": { "name": "Development", "text": "Websites, services, apps and bots" },
+    "printing": { "name": "3D printing and modelling", "text": "From a sketch to a finished part" }
+  },
+  "home": {
+    "heroStart": "We build", "heroWords": ["services", "products", "apps", "solutions", "platforms", "tools", "automation"], "heroEnd": "— making complex simple.",
+    "lead": "Solutions for businesses and people, our own blog, development services and much more.",
+    "pause": "Pause the slides", "resume": "Resume the slides", "slides": "Banners",
+    "featured": "Projects we are proud of",
+    "calsync": { "title": "The SPbUTUE timetable in your calendar", "text": "Enter your group and subscribe with a link: classes appear in the calendar on your phone and computer and stay up to date." }
+  },
+  "productsPage": { "title": "Built in-house", "lead": "Services for yourself, solutions for business and everyday utilities. Most of them are open source." },
+  "productPages": {
+    "features": "Features",
+    "panel": "Control panel",
+    "start": "Getting started",
+    "discuss": "Discuss a rollout",
+    "player": "Android TV player",
+    "more": "More about {name}",
+    "download": "Download ISO",
+    "build": "Build the image from source",
+    "anyscreen": {
+      "title": "Digital signage",
+      "lead": "Manage the content on your screens from a web panel. Deploy the project on your own server to keep your data fully private.",
+      "features": [
+        {"title": "Any content", "text": "Videos, images and websites, including Yandex DataLens dashboards. Pages refresh by themselves at the interval you set."},
+        {"title": "Playlists", "text": "Put items in order and set how many seconds each one is shown."},
+        {"title": "Schedules", "text": "Show content by weekday, time and date for a group of screens or a single one."},
+        {"title": "Works offline", "text": "The Android TV player keeps content on the device and continues on schedule if the connection drops."},
+        {"title": "Screens in view", "text": "The panel shows which screen is online and what it is playing right now."},
+        {"title": "On-premise", "text": "The system runs on your server, so content and settings stay with you. Everything can be moved to another server with a backup."}
+      ],
+      "shots": [
+        "All screens with a live preview",
+        "A playlist with a duration for each item",
+        "Schedules for groups of screens"
+      ],
+      "steps": [
+        {"title": "Install the server", "text": "One command installs everything, asks for a domain and issues a certificate."},
+        {"title": "Connect a screen", "text": "Open the player on Android TV or in a browser and enter the code from the screen in the panel."},
+        {"title": "Add content", "text": "Upload files or add links, then choose what to show and when."}
+      ]
+    },
+    "fenestra": {
+      "title": "A lightweight web kiosk distribution",
+      "lead": "A live USB system based on Debian that turns an ordinary computer into a kiosk with your website.",
+      "features": [
+        {"title": "Runs from a USB stick", "text": "The system starts straight from USB. Nothing has to be installed on the computer’s disk."},
+        {"title": "Only your website", "text": "Chromium runs full screen, with no desktop or toolbars. If the browser closes, it starts again."},
+        {"title": "Back to the start page", "text": "When nobody uses the kiosk, it reopens the start page after the time you set."},
+        {"title": "Monitoring", "text": "The kiosk regularly tells Uptime Kuma that it is running. If the signal stops, you get an alert."},
+        {"title": "Any orientation", "text": "Four screen positions. Touch input rotates together with the picture."},
+        {"title": "Settings are kept", "text": "They live on a separate partition of the USB stick and survive a restart."}
+      ],
+      "setup": {"title": "Set up right on the screen", "text": "After power-on the kiosk starts by itself in 30 seconds. The Setup item opens a wizard where you set:", "list": ["the website address", "the idle time before returning to the start page", "the screen orientation", "the monitoring link"]},
+      "steps": [
+        {"title": "Download the ISO", "text": "The image is for computers with an x86-64 processor."},
+        {"title": "Write it to a USB stick", "text": "Use balenaEtcher or Rufus and a stick of 8 GB or more."},
+        {"title": "Turn on the kiosk", "text": "On the first start it prepares the settings partition by itself."}
+      ]
+    }
+  },
+  "softwarePage": { "title": "Programs for work", "own": "Speedware apps", "lead": "Files are downloaded from our server or from the developer's website.", "categories": "Categories", "download": "Download", "site": "Developer's website", "empty": "Coming together, check back later" },
+  "blogPage": { "title": "Articles", "lead": "Hands-on breakdowns and how-tos.", "read": "Read" },
+  "post": { "back": "Blog", "toc": "Contents", "minutes": "{n} min", "draft": "Draft", "edit": "Edit", "copy": "Copy", "copied": "Copied", "copyFailed": "Failed", "russian": "Articles are published in Russian.", "translated": "Translated automatically. The original article is in Russian." },
+  "servicesPage": {
+    "title": "We can help with that", "lead": "Tell us a little about your project and we will discuss the scope, timing and cost.",
+    "devText": "We build the kind of things we use ourselves. A small bot or a full service with an app and an admin panel.",
+    "devList": ["Websites and web services", "Apps for iOS, Android TV and Windows", "Telegram bots", "Kiosks and digital signage", "Deployment on your own server"],
+    "devButton": "Discuss development", "devSubject": "Development", "codeIdea": "yours", "codeDone": "✓ in production",
+    "printText": "We will model a part from a drawing, sketch or sample and print it on Bambu Lab equipment.",
+    "printList": ["Electronics enclosures and mounts", "Replacements for broken parts", "Prototypes and mock-ups", "Printing from your model"],
+    "photo": "Photo", "printButton": "Discuss printing", "printSubject": "3D printing"
+  },
+  "aboutPage": {
+    "title": "Who we are", "lead": "is an independent technology project that brings together digital products, software and IT solutions for a range of tasks. We build, launch and develop every part of it ourselves.",
+    "cards": [
+      { "title": "Open development", "text": "We believe in the open-source community. That is why most of our projects are open source." },
+      { "title": "Solid engineering", "text": "Behind the minimalist design is a considered architecture and a modern stack. We choose tools for the specific task." },
+      { "title": "Ease and reliability", "text": "Products for people, not for ticking boxes. Everything we build meets a real need while keeping the interface intuitive." }
+    ]
+  },
+  "footer": { "map": "Site map", "contacts": "Contacts", "mail": "Email", "setka": "Setka", "status": "Status", "discuss": "Discuss a project", "in": "on", "qr": "QR code for Telegram" },
+  "notFound": { "title": "It wasn't us who broke it.", "text": "The page has moved or never existed. Check the address or go back to the home page.", "home": "Home page" },
+  "error": { "text": "Could not load the data.", "retry": "Try again" },
+  "preview": {
+    "countries": { "RU": "Russia", "FI": "Finland", "PL": "Poland", "DE": "Germany", "NL": "Netherlands", "ES": "Spain", "AE": "UAE", "US": "USA", "JP": "Japan" },
+    "balance": "Balance", "income": "Income", "expenses": "Expenses", "servers": "Servers",
+    "pairing": "Enter this code in the control panel", "expires": "This code expires in",
+    "recording": "Listening", "reminder": "Reminder", "event": "Event", "note": "Note",
+    "reminderText": "Call the service centre", "reminderWhen": "Tomorrow, 10:00", "eventText": "Team call", "eventWhen": "Fri, 15:30", "noteText": "Strategy 2027",
+    "signIn": "Sign in to Finman", "signInWith": "Sign in with SW ID", "oneAccount": "One account", "signedIn": "Signed in",
+    "kiosk": "Kiosk · Lobby", "screen": "Screen", "portrait": "Portrait", "refresh": "Refresh", "refreshValue": "10 min", "heartbeatValue": "60 s",
+    "schedule": "Schedule", "scheduleValue": "Mon–Fri, 09:00–18:00", "keep": "Retention", "keepValue": "30 days", "live": "recording", "copying": "Copying to"
+  },
+  "phrases": [
+    "this is fine", "questionable, but okay", "he was a guy from tech who loved code", "everything will be fine, or else it won't",
+    "nobody said it would be easy", "never put off until tomorrow what you can simply not do", "tomorrow never comes", "why are we doing this?",
+    "if it works, don't touch it", "good people are rare, take care of me", "I'll do it in an hour, sometime this week", "it works, period",
+    "a five-minute job", "nothing is clear, but very interesting", "we don't know what this is", "not a bug, a feature", "for money, yes",
+    "give that advice to yourself", "needed it yesterday", "the problem is not on our side", "I survived the week, but the next one started",
+    "I don't like it", "the deadline was yesterday", "tomorrow is already too late", "let's try everything until it works", "I'm allowed to",
+    "it's great, but redo it", "don't waste my time", "the wise love to learn, fools love to teach", "well, actually…", "everybody understands everything",
+    "I can afford it", "it wasn't us who broke it", "don't blame lazy people, they didn't do anything", "stop thinking, start doing", "no bugs — no drama",
+    "I learned from my mistakes, the next one will be fatal", "quod erat demonstrandum", "silence is dearer to me than socialising", "I'll fix it later",
+    "not today", "widely known in narrow circles", "patch it up and ship it", "that's not how it works", "I hear you", "it works!",
+    "I'm not arguing, just explaining why I'm right", "just curious how long I'll last", "solved one problem and got seven more", "in progress",
+    "perfect and on time don't mix", "not tired, just professionally testing burnout", "this world is perfectly clear to me"
+  ]
+}

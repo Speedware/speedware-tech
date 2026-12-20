@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "home": { "title": "Speedware: sviluppo, soluzioni per aziende e stampa 3D", "description": "Speedware crea la segnaletica digitale Anyscreen, il chiosco web Fenestra e altri servizi. Sviluppo su misura e stampa 3D con Bambu Lab." },
+    "products": { "title": "Prodotti per aziende e uso personale", "description": "I prodotti Speedware: segnaletica digitale, chiosco web, finanze personali, orari nel calendario e utilità per Windows." },
+    "anyscreen": { "title": "Anyscreen: segnaletica digitale on-premise", "description": "Anyscreen è segnaletica digitale sul proprio server: pannello web, playlist, programmazione, player per Android TV e browser." },
+    "fenestra": { "title": "Fenestra: chiosco web Linux su live USB", "description": "Fenestra è un sistema live USB per chioschi web: scarica la ISO, scrivila su una chiavetta e mostra il tuo sito a schermo intero." },
+    "software": { "title": "Software per il lavoro: download", "description": "Scarica Tandem, Scrlog, il player Anyscreen, l'immagine di Fenestra e altri programmi per il lavoro." },
+    "blog": { "title": "Blog", "description": "Il blog di Speedware: analisi e guide pratiche." },
+    "services": { "title": "Sviluppo su misura e stampa 3D", "description": "Siti, app e bot su misura. Modellazione 3D e stampa di pezzi con stampanti Bambu Lab." },
+    "notFound": { "title": "Pagina non trovata", "description": "" }
+  },
+  "date": { "pattern": "{day} {month} {year}", "months": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"] },
+  "units": ["B", "KB", "MB", "GB"],
+  "nav": {
+    "banner": "Annuncio",
+    "label": "Navigazione principale", "menu": "Menu", "language": "Lingua",
+    "products": "Prodotti", "software": "Software", "blog": "Blog", "services": "Servizi",
+    "allProducts": "Tutti i prodotti", "allSoftware": "Tutto il software", "allServices": "Tutti i servizi",
+    "noPosts": "Non ci sono ancora articoli"
+  },
+  "badges": { "partner": "Partner", "restart": "In rilancio", "soon": "Prossimamente" },
+  "groups": { "personal": "Personali", "b2b": "B2B", "utils": "Utilità" },
+  "products": {
+    "finman": { "name": "Finman", "tagline": "Finanze personali", "text": "Gestione delle finanze personali con conti, categorie e una dashboard con grafici." },
+    "nextgate": { "name": "NextGate", "tagline": "Rete di server", "text": "Una rete di server di proprietà in diversi Paesi per una connessione veloce e stabile." },
+    "mobility": { "name": "Mobility", "tagline": "Noleggio bici per corrieri", "text": "L'app per i corrieri che noleggiano bici, con richieste di manutenzione e cronologia dei viaggi." },
+    "mate": { "name": "Mate", "tagline": "Assistente AI personale", "text": "Assistente AI personale sul tuo iPhone, su Apple Watch e nel browser." },
+    "swid": { "name": "SW ID", "tagline": "Un unico account Speedware", "text": "Un unico account per tutti i servizi Speedware, con un accesso comodo." },
+    "anyscreen": { "name": "Anyscreen", "tagline": "Segnaletica digitale", "text": "Segnaletica digitale on-premise: server e dati restano a te, la gestione è in un pannello web, con player per Android TV e browser." },
+    "tandem": { "name": "Tandem", "tagline": "Una finestra sul secondo monitor", "text": "Un modo comodo per duplicare la finestra di un programma sul secondo monitor in Windows." },
+    "fenestra": { "name": "Fenestra", "tagline": "Chiosco web su Linux", "text": "Un sistema live USB leggero per chioschi web, basato su Debian." },
+    "calsync": { "name": "Calsync", "tagline": "L'orario nel calendario", "text": "Un servizio per gli studenti della SPbUTUE di San Pietroburgo che permette di vedere l'orario delle lezioni nel calendario." },
+    "scrlog": { "name": "Scrlog", "tagline": "Registrazione dello schermo programmata", "text": "Registrazione programmata dello schermo per Windows." },
+    "open": "Apri {name}"
+  },
+  "services": {
+    "development": { "name": "Sviluppo", "text": "Siti, servizi, app e bot" },
+    "printing": { "name": "Stampa 3D e modellazione", "text": "Dallo schizzo al pezzo finito" }
+  },
+  "home": {
+    "heroStart": "Creiamo", "heroWords": ["servizi", "prodotti", "app", "soluzioni", "piattaforme", "strumenti", "automazioni"], "heroEnd": "— il complesso, semplice.",
+    "lead": "Soluzioni per aziende e persone, un blog, servizi di sviluppo e molto altro.",
+    "pause": "Ferma lo scorrimento", "resume": "Riprendi lo scorrimento", "slides": "Banner",
+    "featured": "Progetti di cui andiamo fieri",
+    "calsync": { "title": "L'orario della SPbUTUE nel tuo calendario", "text": "Inserisci il gruppo e iscriviti con un link: le lezioni compaiono nel calendario di telefono e computer e si aggiornano da sole." }
+  },
+  "productsPage": { "title": "Sviluppati da noi", "lead": "Servizi personali, soluzioni per le aziende e utilità per tutti i giorni. La maggior parte è open source." },
+  "productPages": {
+    "features": "Funzioni",
+    "panel": "Pannello di controllo",
+    "start": "Come iniziare",
+    "discuss": "Parliamo del progetto",
+    "player": "Player per Android TV",
+    "more": "Scopri {name}",
+    "download": "Scarica la ISO",
+    "build": "Crea l’immagine dal codice sorgente",
+    "anyscreen": {
+      "title": "Segnaletica digitale",
+      "lead": "Gestisci i contenuti dei tuoi schermi da un pannello web. Installa il progetto sul tuo server per la massima riservatezza dei tuoi dati.",
+      "features": [
+        {"title": "Qualsiasi contenuto", "text": "Video, immagini e siti, comprese le dashboard di Yandex DataLens. Le pagine si aggiornano da sole con l’intervallo scelto."},
+        {"title": "Playlist", "text": "Metti i contenuti in ordine e scegli per quanti secondi mostrarli."},
+        {"title": "Programmazione", "text": "Per giorno della settimana, ora e data, su un gruppo di schermi o su uno solo."},
+        {"title": "Funziona senza internet", "text": "Il player per Android TV conserva i contenuti sul dispositivo e continua secondo programma se cade la connessione."},
+        {"title": "Schermi sotto controllo", "text": "Nel pannello si vede quale schermo è online e che cosa sta mostrando."},
+        {"title": "On-premise", "text": "Il sistema gira sul tuo server: contenuti e impostazioni restano a te. Con un backup si può spostare tutto su un altro server."}
+      ],
+      "shots": [
+        "Tutti gli schermi con anteprima dal vivo",
+        "Playlist con la durata di ogni contenuto",
+        "Programmazione per gruppi di schermi"
+      ],
+      "steps": [
+        {"title": "Installa il server", "text": "Un solo comando installa tutto, chiede il dominio ed emette il certificato."},
+        {"title": "Collega uno schermo", "text": "Apri il player su Android TV o nel browser e inserisci nel pannello il codice mostrato."},
+        {"title": "Aggiungi i contenuti", "text": "Carica file o link e scegli che cosa mostrare e quando."}
+      ]
+    },
+    "fenestra": {
+      "title": "Una distribuzione leggera per chioschi web",
+      "lead": "Un sistema live USB basato su Debian che trasforma un normale computer in un chiosco con il tuo sito.",
+      "features": [
+        {"title": "Funziona da chiavetta", "text": "Il sistema parte direttamente da USB. Non serve installare nulla sul disco del computer."},
+        {"title": "Solo il tuo sito", "text": "Chromium è a schermo intero, senza desktop né barre. Se il browser si chiude, riparte."},
+        {"title": "Ritorno alla pagina iniziale", "text": "Se nessuno usa il chiosco, dopo il tempo impostato riapre la pagina iniziale."},
+        {"title": "Monitoraggio", "text": "Il chiosco segnala regolarmente a Uptime Kuma che è attivo. Se il segnale manca, arriva un avviso."},
+        {"title": "Qualsiasi orientamento", "text": "Quattro posizioni dello schermo. Il tocco ruota insieme all’immagine."},
+        {"title": "Impostazioni conservate", "text": "Si trovano su una partizione separata della chiavetta e restano dopo il riavvio."}
+      ],
+      "setup": {"title": "Configurazione direttamente sullo schermo", "text": "All’accensione il chiosco parte da solo dopo 30 secondi. La voce Setup apre una procedura guidata per impostare:", "list": ["l’indirizzo del sito", "il tempo di inattività prima del ritorno alla pagina iniziale", "l’orientamento dello schermo", "il link per il monitoraggio"]},
+      "steps": [
+        {"title": "Scarica la ISO", "text": "L’immagine è per computer con processore x86-64."},
+        {"title": "Scrivila sulla chiavetta", "text": "Vanno bene balenaEtcher o Rufus e una chiavetta da almeno 8 GB."},
+        {"title": "Accendi il chiosco", "text": "Al primo avvio prepara da solo la partizione per le impostazioni."}
+      ]
+    }
+  },
+  "softwarePage": { "title": "Programmi per il lavoro", "own": "App Speedware", "lead": "I file si scaricano dal nostro server o dal sito dello sviluppatore.", "categories": "Categorie", "download": "Scarica", "site": "Sito dello sviluppatore", "empty": "Sezione in preparazione" },
+  "blogPage": { "title": "Articoli", "lead": "Analisi e guide pratiche.", "read": "Leggi" },
+  "post": { "back": "Blog", "toc": "Indice", "minutes": "{n} min", "draft": "Bozza", "edit": "Modifica", "copy": "Copia", "copied": "Copiato", "copyFailed": "Non riuscito", "russian": "Gli articoli sono pubblicati in russo.", "translated": "Tradotto automaticamente. L'articolo originale è in russo." },
+  "servicesPage": {
+    "title": "Possiamo aiutarti", "lead": "Scrivici due righe sul progetto: parleremo di cosa serve, dei tempi e dei costi.",
+    "devText": "Realizziamo ciò che usiamo anche noi. Un piccolo bot o un servizio completo con app e pannello di gestione.",
+    "devList": ["Siti e servizi web", "App per iOS, Android TV e Windows", "Bot per Telegram", "Chioschi e segnaletica digitale", "Installazione sul tuo server"],
+    "devButton": "Parliamo di sviluppo", "devSubject": "Sviluppo", "codeIdea": "la tua", "codeDone": "✓ in produzione",
+    "printText": "Realizziamo il modello da un disegno, uno schizzo o un campione e stampiamo il pezzo con stampanti Bambu Lab.",
+    "printList": ["Custodie per elettronica e supporti", "Sostituzione di pezzi rotti", "Prototipi e plastici", "Stampa da un modello già pronto"],
+    "photo": "Foto", "printButton": "Parliamo di stampa", "printSubject": "Stampa 3D"
+  },
+  "aboutPage": {
+    "title": "Chi siamo", "lead": "è un progetto tecnologico indipendente che unisce lo sviluppo di prodotti digitali, software e soluzioni IT per esigenze diverse. Sviluppiamo, lanciamo e facciamo crescere ogni progetto in autonomia.",
+    "cards": [
+      { "title": "Sviluppo aperto", "text": "Crediamo nella forza della comunità open source. Per questo la maggior parte dei nostri progetti ha il codice aperto." },
+      { "title": "Tecnologia solida", "text": "Dietro un design minimalista ci sono un'architettura ragionata e tecnologie moderne. Scegliamo gli strumenti in base al compito concreto." },
+      { "title": "Comodità e affidabilità", "text": "Prodotti per le persone, non per fare numero. Ogni nostro sviluppo risponde a un'esigenza reale e mantiene un'interfaccia intuitiva." }
+    ]
+  },
+  "footer": { "map": "Mappa del sito", "contacts": "Contatti", "mail": "Email", "setka": "Setka", "status": "Stato", "discuss": "Parliamo del progetto", "in": "su", "qr": "Codice QR per Telegram" },
+  "notFound": { "title": "Non siamo stati noi.", "text": "La pagina è stata spostata o non è mai esistita. Controlla l'indirizzo o torna alla pagina iniziale.", "home": "Pagina iniziale" },
+  "error": { "text": "Impossibile caricare i dati.", "retry": "Riprova" },
+  "preview": {
+    "countries": { "RU": "Russia", "FI": "Finlandia", "PL": "Polonia", "DE": "Germania", "NL": "Paesi Bassi", "ES": "Spagna", "AE": "Emirati Arabi Uniti", "US": "USA", "JP": "Giappone" },
+    "balance": "Saldo", "income": "Entrate", "expenses": "Uscite", "servers": "Server",
+    "pairing": "Inserisci il codice nel pannello", "expires": "Il codice scade tra",
+    "recording": "In ascolto", "reminder": "Promemoria", "event": "Evento", "note": "Nota",
+    "reminderText": "Chiamare l'assistenza", "reminderWhen": "Domani, 10:00", "eventText": "Call con il team", "eventWhen": "Ven, 15:30", "noteText": "Strategia 2027",
+    "signIn": "Accesso a Finman", "signInWith": "Accedi con SW ID", "oneAccount": "Un account", "signedIn": "Accesso eseguito",
+    "kiosk": "Chiosco · Atrio", "screen": "Schermo", "portrait": "Verticale", "refresh": "Aggiorna", "refreshValue": "10 min", "heartbeatValue": "60 s",
+    "schedule": "Orario", "scheduleValue": "Lun–Ven, 09:00–18:00", "keep": "Conservazione", "keepValue": "30 giorni", "live": "in corso", "copying": "Copia in"
+  },
+  "phrases": [
+    "this is fine", "discutibile, ma okay", "era uno del tech che amava il codice", "andrà tutto bene, alla peggio no",
+    "nessuno ha detto che sarebbe stato facile", "non rimandare a domani quello che puoi semplicemente non fare", "domani non arriva mai", "perché lo stiamo facendo?",
+    "finché funziona, meglio non toccare", "le brave persone sono poche, tenetemi da conto", "lo faccio in un'ora, entro la settimana", "funziona, punto",
+    "un lavoretto da 5 minuti", "non si capisce niente, ma è molto interessante", "non sappiamo cosa sia", "non è un bug, è una feature", "per soldi, sì",
+    "il consiglio dallo a te stesso", "serviva ieri", "il problema non è dalla nostra parte", "ho resistito una settimana, ma è iniziata la prossima",
+    "non mi piace", "la scadenza era ieri", "domani è già tardi", "proviamo di tutto finché non funziona", "io posso",
+    "tutto bellissimo, ma è da rifare", "non fatemi perdere tempo", "il saggio ama imparare, lo sciocco insegnare", "pignolo", "tutti capiscono tutto",
+    "me lo posso permettere", "non siamo stati noi", "non sgridate i pigri, non hanno fatto niente", "non c'è da pensare, c'è da fare", "no bugs — no drama",
+    "ho imparato dagli errori, il prossimo sarà fatale", "come volevasi dimostrare", "preferisco il silenzio alla socialità", "lo sistemo dopo",
+    "not today", "molto noto in cerchie ristrette", "un po' così, un po' cosà e via in produzione", "non funziona così", "ho preso nota", "funziona!",
+    "non discuto, spiego solo perché ho ragione", "sono curioso di vedere quanto resisto", "ho risolto un problema e ne ho avuti altri sette", "in corso",
+    "perfetto e puntuale non vanno insieme", "non sono stanco, collaudo il burnout da professionista", "questo mondo mi è chiarissimo"
+  ]
+}

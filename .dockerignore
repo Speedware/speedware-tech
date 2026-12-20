@@ -1,0 +1,11 @@
+*
+!cmd
+!internal
+!locales
+!go.mod
+!go.sum
+!web
+web/node_modules
+web/dist
+**/.DS_Store
+**/*_test.go

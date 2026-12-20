@@ -1,0 +1,48 @@
+{{define "product"}}<li><a href="{{link (productPath .)}}">{{t "products" . "name"}}</a>: {{t "products" . "text"}}</li>{{end}}
+{{- define "posts"}}{{range .}}<article{{if not .Translated}} lang="ru"{{end}}><h2><a href="{{link (print "/blog/" .Slug)}}">{{.Title}}</a></h2><p>{{.Excerpt}}</p></article>{{end}}{{end -}}
+<main class="prerender">
+<nav><a href="{{link "/"}}">Speedware</a> <a href="{{link "/products"}}">{{t "nav" "products"}}</a> <a href="{{link "/software"}}">{{t "nav" "software"}}</a> <a href="{{link "/blog"}}">{{t "nav" "blog"}}</a> <a href="{{link "/services"}}">{{t "nav" "services"}}</a></nav>
+{{if eq .Name "home" -}}
+<h1>{{t "home" "heroStart"}} {{index (list "home" "heroWords") 0}} {{t "home" "heroEnd"}}</h1>
+<p>{{t "home" "lead"}}</p>
+<h2>{{t "aboutPage" "title"}}</h2>
+<p>Speedware {{t "aboutPage" "lead"}}</p>
+{{range list "aboutPage" "cards"}}<h3>{{.title}}</h3><p>{{.text}}</p>{{end}}
+<h2>{{t "home" "featured"}}</h2>
+<ul>{{range featured}}{{template "product" .}}{{end}}</ul>
+<h2>{{t "nav" "services"}}</h2>
+<ul><li><a href="{{link "/services#development"}}">{{t "services" "development" "name"}}</a>: {{t "servicesPage" "devText"}}</li><li><a href="{{link "/services#printing"}}">{{t "services" "printing" "name"}}</a>: {{t "servicesPage" "printText"}}</li></ul>
+{{- else if eq .Name "products" -}}
+<h1>{{t "productsPage" "title"}}</h1>
+<p>{{t "productsPage" "lead"}}</p>
+{{range groups}}<h2>{{t "groups" .ID}}</h2><ul>{{range .Items}}{{template "product" .}}{{end}}</ul>{{end}}
+{{- else if isProduct .Name -}}
+<h1>{{t "products" .Name "name"}}: {{t "productPages" .Name "title"}}</h1>
+<p>{{t "productPages" .Name "lead"}}</p>
+<h2>{{t "productPages" "features"}}</h2>
+{{range list "productPages" .Name "features"}}<h3>{{.title}}</h3><p>{{.text}}</p>{{end}}
+<h2>{{t "productPages" "start"}}</h2>
+<ol>{{range list "productPages" .Name "steps"}}<li><b>{{.title}}</b>. {{.text}}</li>{{end}}</ol>
+{{$name := .Name}}{{range .Site.Software}}{{if and (eq .Category $name) .FileSize}}<p><a href="/software/{{.ID}}/download">{{t "softwarePage" "download"}} {{.Name}} {{.Version}}</a></p>{{end}}{{end}}
+{{- else if eq .Name "software" -}}
+<h1>{{t "softwarePage" "title"}}</h1>
+<p>{{t "softwarePage" "lead"}}</p>
+<h2>{{t "softwarePage" "own"}}</h2>
+<ul>{{range ownApps}}{{template "product" .}}{{end}}</ul>
+{{$software := .Site.Software}}{{range $category := .Site.Categories}}<h2>{{.Name}}</h2>{{if .Text}}<p>{{.Text}}</p>{{end}}<ul>{{range $software}}{{if eq .Category $category.ID}}<li>{{.Name}} {{.Version}}: {{.Description}}</li>{{end}}{{end}}</ul>{{end}}
+{{- else if eq .Name "blog" -}}
+<h1>{{t "blogPage" "title"}}</h1>
+<p>{{t "blogPage" "lead"}}</p>
+{{template "posts" .Posts}}
+{{- else if eq .Name "post" -}}
+<article{{if not .Post.Translated}} lang="ru"{{end}}><h1>{{.Post.Title}}</h1>{{.PostHTML}}</article>
+{{- else if eq .Name "services" -}}
+<h1>{{t "servicesPage" "title"}}</h1>
+<p>{{t "servicesPage" "lead"}}</p>
+<h2>{{t "services" "development" "name"}}</h2><p>{{t "servicesPage" "devText"}}</p><ul>{{range list "servicesPage" "devList"}}<li>{{.}}</li>{{end}}</ul>
+<h2>{{t "services" "printing" "name"}}</h2><p>{{t "servicesPage" "printText"}}</p><ul>{{range list "servicesPage" "printList"}}<li>{{.}}</li>{{end}}</ul>
+{{- else -}}
+<h1>{{t "notFound" "title"}}</h1>
+<p>{{t "notFound" "text"}}</p>
+{{- end}}
+</main>

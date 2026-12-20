@@ -1,0 +1,23 @@
+[Unit]
+Description=speedware.tech
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+User=speedware
+StateDirectory=speedware
+Environment=HOST=127.0.0.1 PORT=3000
+Environment=WEB_DIR=/opt/speedware/current/web DATA_DIR=/var/lib/speedware
+Environment="DATABASE_URL=user=speedware dbname=speedware host=/var/run/postgresql"
+Environment=GOMEMLIMIT=200MiB
+EnvironmentFile=/etc/speedware.env
+ExecStart=/opt/speedware/current/speedware
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

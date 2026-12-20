@@ -1,0 +1,75 @@
+name: speedware-tech
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: speedware
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: speedware
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U speedware -d speedware"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  app:
+    build: .
+    image: ${COMPOSE_PROJECT_NAME}:latest
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://speedware:${POSTGRES_PASSWORD}@db:5432/speedware
+      ADMIN_LOGIN: ${ADMIN_LOGIN:?set ADMIN_LOGIN in .env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD in .env}
+      SITE_URL: https://${SITE_DOMAIN:-speedware.tech}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-2048}
+      TRUST_PROXY: ${TRUST_PROXY:-1}
+      TRANSLATE_URL: http://translate:5000
+    volumes:
+      - app_data:/data
+    ports:
+      - "127.0.0.1:${APP_PORT:-3000}:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://127.0.0.1:3000/healthz"]
+      interval: 5s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+    restart: unless-stopped
+
+  translate:
+    image: libretranslate/libretranslate:v1.11.0
+    environment:
+      LT_LOAD_ONLY: ru,en,de,it
+      LT_DISABLE_WEB_UI: "true"
+      LT_THREADS: 2
+    volumes:
+      - translate_data:/home/libretranslate/.local
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    profiles: [caddy]
+    depends_on:
+      - app
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:-speedware.tech}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    restart: unless-stopped
+
+volumes:
+  db_data:
+  app_data:
+  translate_data:
+  caddy_data:
