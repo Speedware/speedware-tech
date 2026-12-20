@@ -1,7 +1,7 @@
 import { reactive } from 'vue';
 import router from '../router.js';
 
-export const session = reactive({ login: '', maxUploadMb: 0, translation: false });
+export const session = reactive({ login: '', maxUploadMb: 0, translation: false, unread: 0 });
 
 function expired() {
   const { fullPath, meta } = router.currentRoute.value;

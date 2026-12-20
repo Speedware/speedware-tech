@@ -63,6 +63,16 @@ type Category struct {
 	Icon string `json:"icon"`
 }
 
+type Message struct {
+	ID        int       `json:"id"`
+	Topic     string    `json:"topic"`
+	Name      string    `json:"name"`
+	Contact   string    `json:"contact"`
+	Text      string    `json:"text"`
+	Seen      bool      `json:"seen"`
+	CreatedAt time.Time `json:"createdAt"`
+}
+
 type Banner struct {
 	Enabled  bool   `json:"enabled"`
 	Color    string `json:"color"`
@@ -219,6 +229,32 @@ func (s *Store) DeleteCategory(ctx context.Context, id int) error {
 	if err == nil && tag.RowsAffected() == 0 {
 		return ErrConflict
 	}
+	return err
+}
+
+func (s *Store) AddMessage(ctx context.Context, item Message) error {
+	_, err := s.Pool.Exec(ctx, "INSERT INTO messages (topic, name, contact, text) VALUES ($1, $2, $3, $4)", item.Topic, item.Name, item.Contact, item.Text)
+	return err
+}
+
+func (s *Store) Messages(ctx context.Context) ([]Message, error) {
+	rows, _ := s.Pool.Query(ctx, "SELECT id, topic, name, contact, text, seen, created_at FROM messages ORDER BY id DESC")
+	return pgx.CollectRows(rows, pgx.RowToStructByPos[Message])
+}
+
+func (s *Store) UnreadMessages(ctx context.Context) (int, error) {
+	var count int
+	err := s.Pool.QueryRow(ctx, "SELECT count(*) FROM messages WHERE NOT seen").Scan(&count)
+	return count, err
+}
+
+func (s *Store) MarkMessage(ctx context.Context, id int, seen bool) error {
+	_, err := s.Pool.Exec(ctx, "UPDATE messages SET seen = $2 WHERE id = $1", id, seen)
+	return err
+}
+
+func (s *Store) DeleteMessage(ctx context.Context, id int) error {
+	_, err := s.Pool.Exec(ctx, "DELETE FROM messages WHERE id = $1", id)
 	return err
 }
 

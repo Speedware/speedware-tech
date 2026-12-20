@@ -454,6 +454,39 @@ func TestServer(t *testing.T) {
 		want(t, c.upload(http.MethodPost, "/api/admin/software", fields, "", "", ""), http.StatusUnprocessableEntity)
 	})
 
+	t.Run("messages", func(t *testing.T) {
+		const admin = "/api/admin/messages"
+		guest := c.anonymous()
+		send := func(ip string, extra map[string]string) result {
+			body := map[string]string{"topic": "printing", "name": " Анна ", "contact": "@anna_test", "text": "Нужна деталь <b>"}
+			for key, value := range extra {
+				body[key] = value
+			}
+			return guest.json(http.MethodPost, "/api/messages", body, map[string]string{"X-Forwarded-For": ip})
+		}
+		for _, broken := range []map[string]string{{"contact": " "}, {"text": " "}, {"topic": "x"}} {
+			want(t, send("10.1.0.1", broken), http.StatusUnprocessableEntity)
+		}
+		want(t, send("10.1.0.1", map[string]string{"website": "spam"}), http.StatusOK)
+		want(t, guest.json(http.MethodPost, "/api/messages", map[string]string{}, map[string]string{"Origin": "https://evil.example"}), http.StatusForbidden)
+		want(t, guest.get(admin), http.StatusUnauthorized)
+		if body := c.get(admin).body; strings.TrimSpace(body) != "[]" {
+			t.Fatal(body)
+		}
+		for range messageLimit {
+			want(t, send("10.1.0.1", nil), http.StatusOK)
+		}
+		want(t, send("10.1.0.1", nil), http.StatusTooManyRequests)
+		want(t, send("10.1.0.2", nil), http.StatusOK)
+		contains(t, c.get("/api/admin/me").body, `"unread":6`)
+		contains(t, c.get(admin).body, `"id":6,"topic":"printing","name":"Анна","contact":"@anna_test"`)
+		want(t, guest.json(http.MethodPut, admin+"/6", map[string]bool{"seen": true}, nil), http.StatusUnauthorized)
+		want(t, c.json(http.MethodPut, admin+"/6", map[string]bool{"seen": true}, nil), http.StatusOK)
+		want(t, guest.send(http.MethodDelete, admin+"/5", nil, nil), http.StatusUnauthorized)
+		want(t, c.send(http.MethodDelete, admin+"/5", nil, nil), http.StatusOK)
+		contains(t, c.get("/api/admin/me").body, `"unread":4`)
+	})
+
 	t.Run("banner", func(t *testing.T) {
 		banner := func(extra map[string]any) map[string]any {
 			value := map[string]any{"enabled": true, "color": "#FACC15", "linkUrl": "/blog", "text": "</script><b>Скидка</b>", "linkText": "Подробнее"}

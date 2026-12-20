@@ -365,6 +365,43 @@ button.btn-primary { color: #fff; }
 
 .hero-content { max-width: max(880px, 58vw); }
 
+/* Forms */
+
+.field { display: flex; flex-direction: column; gap: 7px; min-width: 0; flex: 1; font-size: 14px; }
+.field > span { font-weight: 500; }
+.field textarea { resize: vertical; }
+.field input:not([type="checkbox"], [type="color"], [type="file"]), .field select, .field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+}
+.form-error { padding: 12px 16px; border-radius: 8px; background: #fee2e2; color: #991b1b; font-size: 14px; }
+
+.feedback { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: none; border-radius: 16px; background: var(--surface); color: var(--text); box-shadow: 0 30px 80px rgba(13, 12, 47, 0.3); }
+.feedback::backdrop { background: rgba(13, 12, 47, 0.45); }
+.feedback[open] { animation: feedback-in .25s ease; }
+@keyframes feedback-in {
+  from { opacity: 0; transform: translateY(12px); }
+}
+html:has(.feedback[open]) { overflow: hidden; }
+.feedback-body { padding: 28px; }
+.feedback-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.feedback-head > div { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.feedback h2 { font-size: 24px; letter-spacing: -0.02em; }
+.feedback-close { width: 40px; height: 40px; margin: -8px -8px 0 0; flex-shrink: 0; border: none; border-radius: 8px; background: none; color: var(--muted); font: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+.feedback-close:hover { background: var(--bg); color: var(--text); }
+.feedback form, .feedback-done { display: flex; flex-direction: column; gap: 16px; }
+.feedback .btn { align-self: flex-start; }
+.feedback .field input, .feedback .field textarea { font-size: 16px; }
+.feedback-done p { font-size: 16px; line-height: 1.55; }
+.feedback-trap { position: absolute; left: -9999px; }
+.feedback :is(input, textarea, button):focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
 /* Home slides */
 
 .slides { position: relative; flex: 1; display: grid; overflow: hidden; background: #0d0c2f; }
@@ -1389,8 +1426,9 @@ button.btn-primary { color: #fff; }
 .footer-nav { flex: 1; max-width: 720px; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 32px 24px; }
 .footer-nav > div { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
 .footer-title { font-size: 14px; font-weight: 600; }
-.footer-nav a { font-size: 14px; color: var(--muted); transition: color .2s ease; }
-.footer-nav a:hover { color: var(--accent); }
+.footer-nav :is(a, button) { font-size: 14px; color: var(--muted); transition: color .2s ease; }
+.footer-nav button { padding: 0; border: none; background: none; font-family: inherit; text-align: left; cursor: pointer; }
+.footer-nav :is(a, button):hover { color: var(--accent); }
 
 .footer-qr-card {
   display: flex;

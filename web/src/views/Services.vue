@@ -1,9 +1,7 @@
 <script setup>
 import { t } from '../i18n.js';
-import { contactEmail } from '../catalog.js';
+import { openFeedback } from '../feedback.js';
 import PhotoCredit from '../components/PhotoCredit.vue';
-
-const mail = (subject) => `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}`;
 </script>
 
 <template>
@@ -20,7 +18,7 @@ const mail = (subject) => `mailto:${contactEmail}?subject=${encodeURIComponent(s
           <h2>{{ t('services.development.name') }}</h2>
           <p>{{ t('servicesPage.devText') }}</p>
           <ul class="service-list"><li v-for="item in t('servicesPage.devList')" :key="item">{{ item }}</li></ul>
-          <a class="btn btn-primary" :href="mail(t('servicesPage.devSubject'))">{{ t('servicesPage.devButton') }}</a>
+          <button class="btn btn-primary" type="button" @click="openFeedback('development')">{{ t('servicesPage.devButton') }}</button>
         </div>
         <div class="service-visual">
           <div class="code-window" aria-hidden="true">
@@ -46,7 +44,7 @@ const mail = (subject) => `mailto:${contactEmail}?subject=${encodeURIComponent(s
           <h2>{{ t('services.printing.name') }}</h2>
           <p>{{ t('servicesPage.printText') }}</p>
           <ul class="service-list"><li v-for="item in t('servicesPage.printList')" :key="item">{{ item }}</li></ul>
-          <a class="btn btn-primary" :href="mail(t('servicesPage.printSubject'))">{{ t('servicesPage.printButton') }}</a>
+          <button class="btn btn-primary" type="button" @click="openFeedback('printing')">{{ t('servicesPage.printButton') }}</button>
         </div>
         <div class="service-photos">
           <img src="/image/printing/a1.webp" alt="Bambu Lab A1" width="1600" height="1068" />

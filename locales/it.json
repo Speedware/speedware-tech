@@ -102,10 +102,10 @@
     "title": "Possiamo aiutarti", "lead": "Scrivici due righe sul progetto: parleremo di cosa serve, dei tempi e dei costi.",
     "devText": "Realizziamo ciò che usiamo anche noi. Un piccolo bot o un servizio completo con app e pannello di gestione.",
     "devList": ["Siti e servizi web", "App per iOS, Android TV e Windows", "Bot per Telegram", "Chioschi e segnaletica digitale", "Installazione sul tuo server"],
-    "devButton": "Parliamo di sviluppo", "devSubject": "Sviluppo", "codeIdea": "la tua", "codeDone": "✓ in produzione",
+    "devButton": "Parliamo di sviluppo", "codeIdea": "la tua", "codeDone": "✓ in produzione",
     "printText": "Realizziamo il modello da un disegno, uno schizzo o un campione e stampiamo il pezzo con stampanti Bambu Lab.",
     "printList": ["Custodie per elettronica e supporti", "Sostituzione di pezzi rotti", "Prototipi e plastici", "Stampa da un modello già pronto"],
-    "photo": "Foto", "printButton": "Parliamo di stampa", "printSubject": "Stampa 3D"
+    "photo": "Foto", "printButton": "Parliamo di stampa"
   },
   "aboutPage": {
     "title": "Chi siamo", "lead": "è un progetto tecnologico indipendente che unisce lo sviluppo di prodotti digitali, software e soluzioni IT per esigenze diverse. Sviluppiamo, lanciamo e facciamo crescere ogni progetto in autonomia.",
@@ -115,7 +115,11 @@
       { "title": "Comodità e affidabilità", "text": "Prodotti per le persone, non per fare numero. Ogni nostro sviluppo risponde a un'esigenza reale e mantiene un'interfaccia intuitiva." }
     ]
   },
-  "footer": { "map": "Mappa del sito", "contacts": "Contatti", "mail": "Email", "setka": "Setka", "status": "Stato", "discuss": "Parliamo del progetto", "in": "su", "qr": "Codice QR per Telegram" },
+  "footer": { "map": "Mappa del sito", "contacts": "Contatti", "setka": "Setka", "status": "Stato", "discuss": "Parliamo del progetto", "in": "su", "qr": "Codice QR per Telegram" },
+  "feedback": {
+    "title": "Scrivici", "name": "Nome", "contact": "Telefono, email o Telegram", "text": "Messaggio", "send": "Invia", "close": "Chiudi",
+    "sent": "Messaggio inviato. Ti ricontatteremo.", "failed": "Invio non riuscito. Controlla la connessione e riprova.", "tooMany": "Troppi messaggi di seguito. Riprova tra 15 minuti."
+  },
   "notFound": { "title": "Non siamo stati noi.", "text": "La pagina è stata spostata o non è mai esistita. Controlla l'indirizzo o torna alla pagina iniziale.", "home": "Pagina iniziale" },
   "error": { "text": "Impossibile caricare i dati.", "retry": "Riprova" },
   "preview": {

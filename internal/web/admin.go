@@ -69,7 +69,11 @@ func (s *Server) login(w http.ResponseWriter, r *http.Request) error {
 }
 
 func (s *Server) me(w http.ResponseWriter, r *http.Request) error {
-	return writeJSON(w, http.StatusOK, map[string]any{"login": currentAdmin(r).Login, "maxUploadMb": s.cfg.MaxUploadMB, "translation": s.translator.Enabled()})
+	unread, err := s.store.UnreadMessages(r.Context())
+	if err != nil {
+		return err
+	}
+	return writeJSON(w, http.StatusOK, map[string]any{"login": currentAdmin(r).Login, "maxUploadMb": s.cfg.MaxUploadMB, "translation": s.translator.Enabled(), "unread": unread})
 }
 
 func (s *Server) logout(w http.ResponseWriter, r *http.Request) error {

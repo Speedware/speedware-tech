@@ -32,6 +32,7 @@ type Server struct {
 	files      *files.Storage
 	translator *translate.Service
 	pages      *pages
+	messages   *auth.Limiter
 }
 
 type handler func(w http.ResponseWriter, r *http.Request) error
@@ -50,7 +51,7 @@ func New(cfg config.Config, st *store.Store, authService *auth.Service, storage 
 	if err != nil {
 		return nil, err
 	}
-	s := &Server{cfg: cfg, store: st, auth: authService, files: storage, translator: translator, pages: pages}
+	s := &Server{cfg: cfg, store: st, auth: authService, files: storage, translator: translator, pages: pages, messages: auth.NewLimiter(messageLimit, messageWindow)}
 
 	mux := http.NewServeMux()
 	public := func(pattern string, h handler) { mux.Handle(pattern, handle(h)) }
@@ -60,6 +61,7 @@ func New(cfg config.Config, st *store.Store, authService *auth.Service, storage 
 	public("GET /api/posts", s.getPosts)
 	public("GET /api/posts/{slug}", s.getPost)
 	public("GET /software/{id}/download", s.download)
+	public("POST /api/messages", s.sendMessage)
 	public("POST /api/admin/login", s.login)
 
 	admin("GET /api/admin/me", s.me)
@@ -81,6 +83,9 @@ func New(cfg config.Config, st *store.Store, authService *auth.Service, storage 
 	admin("POST /api/admin/categories", s.saveCategory)
 	admin("PUT /api/admin/categories/{id}", s.saveCategory)
 	admin("DELETE /api/admin/categories/{id}", s.deleteCategory)
+	admin("GET /api/admin/messages", s.adminMessages)
+	admin("PUT /api/admin/messages/{id}", s.markMessage)
+	admin("DELETE /api/admin/messages/{id}", s.deleteMessage)
 	admin("GET /api/admin/banner", s.adminBanner)
 	admin("PUT /api/admin/banner", s.saveBanner)
 	admin("GET /api/admin/translation", s.translationStatus)

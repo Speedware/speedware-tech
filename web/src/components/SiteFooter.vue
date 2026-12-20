@@ -1,7 +1,8 @@
 <script setup>
 import { localize, t } from '../i18n.js';
-import { contactEmail, productGroups, services } from '../catalog.js';
+import { productGroups, services } from '../catalog.js';
 import { data } from '../data.js';
+import { openFeedback } from '../feedback.js';
 import BrandLogo from './BrandLogo.vue';
 
 const year = new Date().getFullYear();
@@ -33,7 +34,7 @@ const year = new Date().getFullYear();
         </div>
         <div>
           <span class="footer-title">{{ t('footer.contacts') }}</span>
-          <a :href="`mailto:${contactEmail}`">{{ t('footer.mail') }}</a>
+          <button type="button" @click="openFeedback()">{{ t('feedback.title') }}</button>
           <a href="https://github.com/speedware" target="_blank" rel="noopener">GitHub</a>
           <a href="https://set.ki/96XeJXm" target="_blank" rel="noopener">{{ t('footer.setka') }}</a>
           <a href="https://uptime.speedware.tech/status/speedware" target="_blank" rel="noopener">{{ t('footer.status') }}</a>

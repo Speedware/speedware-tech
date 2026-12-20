@@ -23,6 +23,7 @@ const router = createRouter({
       { path: 'software', component: () => import('./admin/Software.vue'), meta: { title: 'Софт', section: 'software' } },
       { path: 'software/:id(new|\\d+)', component: () => import('./admin/SoftwareForm.vue'), meta: { title: 'Программа', section: 'software' } },
       { path: 'software/categories', component: () => import('./admin/Categories.vue'), meta: { title: 'Категории', section: 'software' } },
+      { path: 'messages', component: () => import('./admin/Messages.vue'), meta: { title: 'Заявки', section: 'messages' } },
       { path: 'banner', component: () => import('./admin/Banner.vue'), meta: { title: 'Баннер', section: 'banner' } },
       { path: 'settings', component: () => import('./admin/Settings.vue'), meta: { title: 'Настройки', section: 'settings' } },
       { path: ':rest(.*)*', redirect: '/admin' },

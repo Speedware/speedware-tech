@@ -8,7 +8,6 @@ import (
 	"encoding/hex"
 	"errors"
 	"strings"
-	"sync"
 	"time"
 
 	"github.com/jackc/pgx/v5"
@@ -33,21 +32,15 @@ type Admin struct {
 	PasswordHash string
 }
 
-type failure struct {
-	count int
-	until time.Time
-}
-
 type Service struct {
 	pool      *pgxpool.Pool
 	hashing   chan struct{}
 	dummyHash string
-	mu        sync.Mutex
-	failures  map[string]failure
+	attempts  *Limiter
 }
 
 func New(pool *pgxpool.Pool) *Service {
-	s := &Service{pool: pool, hashing: make(chan struct{}, 4), failures: map[string]failure{}}
+	s := &Service{pool: pool, hashing: make(chan struct{}, 4), attempts: NewLimiter(maxFailures, window)}
 	s.dummyHash = s.hash(rand.Text())
 	return s
 }
@@ -87,7 +80,7 @@ func (s *Service) EnsureAdmin(ctx context.Context, login, password string) (bool
 }
 
 func (s *Service) Login(ctx context.Context, ip, login, password string) (string, error) {
-	if !s.attempt(ip) {
+	if !s.attempts.Allow(ip) {
 		return "", ErrBlocked
 	}
 	var admin Admin
@@ -102,31 +95,8 @@ func (s *Service) Login(ctx context.Context, ip, login, password string) (string
 	if !s.Verify(password, admin.PasswordHash) {
 		return "", ErrInvalid
 	}
-	s.mu.Lock()
-	delete(s.failures, ip)
-	s.mu.Unlock()
+	s.attempts.Reset(ip)
 	return s.startSession(ctx, admin.ID)
-}
-
-func (s *Service) attempt(ip string) bool {
-	s.mu.Lock()
-	defer s.mu.Unlock()
-	now := time.Now()
-	for key, entry := range s.failures {
-		if now.After(entry.until) {
-			delete(s.failures, key)
-		}
-	}
-	entry, ok := s.failures[ip]
-	if !ok {
-		entry.until = now.Add(window)
-	}
-	if entry.count >= maxFailures {
-		return false
-	}
-	entry.count++
-	s.failures[ip] = entry
-	return true
 }
 
 func (s *Service) startSession(ctx context.Context, adminID int) (string, error) {

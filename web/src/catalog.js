@@ -59,5 +59,3 @@ export const services = [
   { id: 'development', path: '/services#development', icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13l2 2-2 2M13 17h3"/>' },
   { id: 'printing', path: '/services#printing', icon: '<path d="M4 4h16M12 4v4M10 8h4l-2 3z"/><path d="M7 14h10M6 17h12M5 20h14"/>' },
 ];
-
-export const contactEmail = 'hub@speedware.tech';

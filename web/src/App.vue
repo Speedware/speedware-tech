@@ -2,6 +2,7 @@
 import { useRoute } from 'vue-router';
 import { data } from './data.js';
 import { t } from './i18n.js';
+import FeedbackForm from './components/FeedbackForm.vue';
 import SiteBanner from './components/SiteBanner.vue';
 import SiteHeader from './components/SiteHeader.vue';
 import SiteFooter from './components/SiteFooter.vue';
@@ -21,5 +22,6 @@ const reload = () => location.reload();
     <SiteHeader />
     <RouterView :key="route.path" />
     <SiteFooter />
+    <FeedbackForm />
   </div>
 </template>

@@ -1,9 +1,10 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue';
 import { formatSize, localize, t } from '../i18n.js';
-import { contactEmail, products } from '../catalog.js';
+import { products } from '../catalog.js';
 import { addCopyButton } from '../copy.js';
 import { data } from '../data.js';
+import { openFeedback } from '../feedback.js';
 import AnyscreenPanel from '../components/AnyscreenPanel.vue';
 import FenestraSetup from '../components/FenestraSetup.vue';
 import ProductLogo from '../components/ProductLogo.vue';
@@ -31,7 +32,7 @@ onMounted(() => addCopyButton(command.value));
         <p>{{ page.lead }}</p>
         <div class="hero-actions">
           <a v-if="image" class="btn btn-primary" :href="`/software/${image.id}/download`" download>{{ t('productPages.download') }} · {{ formatSize(image.fileSize) }}</a>
-          <a class="btn" :class="{ 'btn-primary': !image }" :href="`mailto:${contactEmail}?subject=${name}`">{{ t('productPages.discuss') }}</a>
+          <button class="btn" :class="{ 'btn-primary': !image }" type="button" @click="openFeedback(id)">{{ t('productPages.discuss') }}</button>
           <a v-if="product.player" class="btn" :href="product.player">{{ t('productPages.player') }}</a>
           <a class="btn" :href="product.url" target="_blank" rel="noopener">GitHub</a>
         </div>

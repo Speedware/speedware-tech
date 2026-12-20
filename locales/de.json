@@ -102,10 +102,10 @@
     "title": "Wir helfen gern", "lead": "Schreiben Sie uns kurz, worum es geht. Dann besprechen wir Umfang, Termin und Kosten.",
     "devText": "Wir bauen, was wir selbst nutzen. Einen kleinen Bot oder einen vollwertigen Dienst mit App und Verwaltungsoberfläche.",
     "devList": ["Websites und Webdienste", "Apps für iOS, Android TV und Windows", "Telegram-Bots", "Kioske und digitale Anzeigen", "Bereitstellung auf Ihrem Server"],
-    "devButton": "Entwicklung besprechen", "devSubject": "Entwicklung", "codeIdea": "Ihre", "codeDone": "✓ in Produktion",
+    "devButton": "Entwicklung besprechen", "codeIdea": "Ihre", "codeDone": "✓ in Produktion",
     "printText": "Wir erstellen ein Modell nach Zeichnung, Skizze oder Muster und drucken das Teil auf Geräten von Bambu Lab.",
     "printList": ["Elektronikgehäuse und Halterungen", "Ersatz für defekte Teile", "Prototypen und Modelle", "Druck nach fertigem Modell"],
-    "photo": "Foto", "printButton": "3D-Druck besprechen", "printSubject": "3D-Druck"
+    "photo": "Foto", "printButton": "3D-Druck besprechen"
   },
   "aboutPage": {
     "title": "Wer wir sind", "lead": "ist ein unabhängiges Technologieprojekt, das digitale Produkte, Software und IT-Lösungen für unterschiedliche Aufgaben vereint. Wir entwickeln, starten und betreuen alle Bereiche selbst.",
@@ -115,7 +115,11 @@
       { "title": "Einfach und zuverlässig", "text": "Produkte für Menschen, nicht fürs Abhaken. Jede unserer Entwicklungen deckt einen echten Bedarf und bleibt dabei intuitiv bedienbar." }
     ]
   },
-  "footer": { "map": "Seitenübersicht", "contacts": "Kontakt", "mail": "E-Mail", "setka": "Setka", "status": "Status", "discuss": "Projekt besprechen", "in": "per", "qr": "QR-Code für Telegram" },
+  "footer": { "map": "Seitenübersicht", "contacts": "Kontakt", "setka": "Setka", "status": "Status", "discuss": "Projekt besprechen", "in": "per", "qr": "QR-Code für Telegram" },
+  "feedback": {
+    "title": "Schreiben Sie uns", "name": "Name", "contact": "Telefon, E-Mail oder Telegram", "text": "Nachricht", "send": "Senden", "close": "Schließen",
+    "sent": "Ihre Nachricht wurde gesendet. Wir melden uns bei Ihnen.", "failed": "Die Nachricht konnte nicht gesendet werden. Prüfen Sie die Verbindung und versuchen Sie es erneut.", "tooMany": "Zu viele Nachrichten hintereinander. Versuchen Sie es in 15 Minuten erneut."
+  },
   "notFound": { "title": "Wir waren das nicht.", "text": "Die Seite ist umgezogen oder hat nie existiert. Prüfen Sie die Adresse oder kehren Sie zur Startseite zurück.", "home": "Zur Startseite" },
   "error": { "text": "Die Daten konnten nicht geladen werden.", "retry": "Erneut versuchen" },
   "preview": {

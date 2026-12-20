@@ -102,10 +102,10 @@
     "title": "We can help with that", "lead": "Tell us a little about your project and we will discuss the scope, timing and cost.",
     "devText": "We build the kind of things we use ourselves. A small bot or a full service with an app and an admin panel.",
     "devList": ["Websites and web services", "Apps for iOS, Android TV and Windows", "Telegram bots", "Kiosks and digital signage", "Deployment on your own server"],
-    "devButton": "Discuss development", "devSubject": "Development", "codeIdea": "yours", "codeDone": "✓ in production",
+    "devButton": "Discuss development", "codeIdea": "yours", "codeDone": "✓ in production",
     "printText": "We will model a part from a drawing, sketch or sample and print it on Bambu Lab equipment.",
     "printList": ["Electronics enclosures and mounts", "Replacements for broken parts", "Prototypes and mock-ups", "Printing from your model"],
-    "photo": "Photo", "printButton": "Discuss printing", "printSubject": "3D printing"
+    "photo": "Photo", "printButton": "Discuss printing"
   },
   "aboutPage": {
     "title": "Who we are", "lead": "is an independent technology project that brings together digital products, software and IT solutions for a range of tasks. We build, launch and develop every part of it ourselves.",
@@ -115,7 +115,11 @@
       { "title": "Ease and reliability", "text": "Products for people, not for ticking boxes. Everything we build meets a real need while keeping the interface intuitive." }
     ]
   },
-  "footer": { "map": "Site map", "contacts": "Contacts", "mail": "Email", "setka": "Setka", "status": "Status", "discuss": "Discuss a project", "in": "on", "qr": "QR code for Telegram" },
+  "footer": { "map": "Site map", "contacts": "Contacts", "setka": "Setka", "status": "Status", "discuss": "Discuss a project", "in": "on", "qr": "QR code for Telegram" },
+  "feedback": {
+    "title": "Write to us", "name": "Name", "contact": "Phone, email or Telegram", "text": "Message", "send": "Send", "close": "Close",
+    "sent": "Your message has been sent. We will get back to you.", "failed": "Could not send the message. Check your connection and try again.", "tooMany": "Too many messages in a row. Try again in 15 minutes."
+  },
   "notFound": { "title": "It wasn't us who broke it.", "text": "The page has moved or never existed. Check the address or go back to the home page.", "home": "Home page" },
   "error": { "text": "Could not load the data.", "retry": "Try again" },
   "preview": {
