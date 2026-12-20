@@ -1,4 +1,5 @@
 const github = 'https://github.com/Speedware';
+const logos = import.meta.glob('./logos/*.svg', { eager: true, query: '?url', import: 'default' });
 
 const fenestraInstall = `git clone https://github.com/Speedware/fenestra-webkiosk.git
 cd fenestra-webkiosk
@@ -16,7 +17,7 @@ export const products = [
   { id: 'fenestra', group: 'b2b', scale: 0.74, url: `${github}/fenestra-webkiosk`, tile: 'orange', platform: 'Live USB OS · x86-64', install: fenestraInstall },
   { id: 'calsync', group: 'utils', scale: 1.08, url: `${github}/calsync` },
   { id: 'scrlog', group: 'utils', scale: 1.16, url: `${github}/scrlog`, platform: 'Windows 10/11', download: `${github}/scrlog/releases/latest` },
-];
+].map((product) => ({ ...product, logo: logos[`./logos/${product.id}.svg`] }));
 
 const pick = (...ids) => ids.map((id) => products.find((product) => product.id === id));
 

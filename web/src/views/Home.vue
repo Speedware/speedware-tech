@@ -70,7 +70,7 @@ const aboutIcons = [
               <span v-if="i === 4" class="hub-cell hub-core"><BrandLogo mark-only /></span>
               <RouterLink class="hub-cell" :to="localize(productPath(shown(tile)))" :aria-label="t(`products.${shown(tile).id}.name`)" @pointerenter="hovered = i" @pointerleave="hovered = -1" @focus="hovered = i" @blur="hovered = -1">
                 <span class="tile-card" :style="{ transform: `rotateX(${tile.turns * 180}deg)` }">
-                  <span v-for="(product, side) in tile.faces" :key="side" class="tile-face" :class="product.tile && `tile-${product.tile}`"><img :src="`/image/projects/${product.id}.svg`" :style="{ scale: product.scale }" alt="" /><span>{{ t(`products.${product.id}.name`) }}</span></span>
+                  <span v-for="(product, side) in tile.faces" :key="side" class="tile-face" :class="product.tile && `tile-${product.tile}`"><img :src="product.logo" :style="{ scale: product.scale }" alt="" /><span>{{ t(`products.${product.id}.name`) }}</span></span>
                 </span>
               </RouterLink>
             </template>

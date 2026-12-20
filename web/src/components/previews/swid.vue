@@ -18,7 +18,7 @@ useInterval(() => { signedIn.value = !signedIn.value; }, 2800);
         <b>{{ t('preview.signIn') }}</b>
       </div>
       <div class="swid-button">
-        <span><img src="/image/projects/swid.svg" alt="" />{{ t('preview.signInWith') }}</span>
+        <span><img src="../../logos/swid.svg" alt="" />{{ t('preview.signInWith') }}</span>
         <span>✓ {{ t('preview.signedIn') }}</span>
       </div>
       <div class="swid-apps">
