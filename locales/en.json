@@ -129,17 +129,8 @@
     "schedule": "Schedule", "scheduleValue": "Mon–Fri, 09:00–18:00", "keep": "Retention", "keepValue": "30 days", "live": "recording", "copying": "Copying to"
   },
   "phrases": [
-    "this is fine", "questionable, but okay", "he was a guy from tech who loved code", "everything will be fine, or else it won't",
-    "nobody said it would be easy", "never put off until tomorrow what you can simply not do", "tomorrow never comes", "why are we doing this?",
-    "if it works, don't touch it", "good people are rare, take care of me", "I'll do it in an hour, sometime this week", "it works, period",
-    "a five-minute job", "nothing is clear, but very interesting", "we don't know what this is", "not a bug, a feature", "for money, yes",
-    "give that advice to yourself", "needed it yesterday", "the problem is not on our side", "I survived the week, but the next one started",
-    "I don't like it", "the deadline was yesterday", "tomorrow is already too late", "let's try everything until it works", "I'm allowed to",
-    "it's great, but redo it", "don't waste my time", "the wise love to learn, fools love to teach", "well, actually…", "everybody understands everything",
-    "I can afford it", "it wasn't us who broke it", "don't blame lazy people, they didn't do anything", "stop thinking, start doing", "no bugs — no drama",
-    "I learned from my mistakes, the next one will be fatal", "quod erat demonstrandum", "silence is dearer to me than socialising", "I'll fix it later",
-    "not today", "widely known in narrow circles", "patch it up and ship it", "that's not how it works", "I hear you", "it works!",
-    "I'm not arguing, just explaining why I'm right", "just curious how long I'll last", "solved one problem and got seven more", "in progress",
-    "perfect and on time don't mix", "not tired, just professionally testing burnout", "this world is perfectly clear to me"
+    "innovation", "technology", "progress", "development", "automation", "design", "architecture", "security", "reliability", "speed",
+    "artificial intelligence", "data", "analytics", "integrations", "cloud services", "open source", "on-premise", "mobile apps", "web platforms", "3D printing",
+    "modelling", "prototypes", "quality", "simplicity", "efficiency", "scalability", "growth", "ideas", "solutions", "future"
   ]
 }

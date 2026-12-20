@@ -129,17 +129,8 @@
     "schedule": "Orario", "scheduleValue": "Lun–Ven, 09:00–18:00", "keep": "Conservazione", "keepValue": "30 giorni", "live": "in corso", "copying": "Copia in"
   },
   "phrases": [
-    "this is fine", "discutibile, ma okay", "era uno del tech che amava il codice", "andrà tutto bene, alla peggio no",
-    "nessuno ha detto che sarebbe stato facile", "non rimandare a domani quello che puoi semplicemente non fare", "domani non arriva mai", "perché lo stiamo facendo?",
-    "finché funziona, meglio non toccare", "le brave persone sono poche, tenetemi da conto", "lo faccio in un'ora, entro la settimana", "funziona, punto",
-    "un lavoretto da 5 minuti", "non si capisce niente, ma è molto interessante", "non sappiamo cosa sia", "non è un bug, è una feature", "per soldi, sì",
-    "il consiglio dallo a te stesso", "serviva ieri", "il problema non è dalla nostra parte", "ho resistito una settimana, ma è iniziata la prossima",
-    "non mi piace", "la scadenza era ieri", "domani è già tardi", "proviamo di tutto finché non funziona", "io posso",
-    "tutto bellissimo, ma è da rifare", "non fatemi perdere tempo", "il saggio ama imparare, lo sciocco insegnare", "pignolo", "tutti capiscono tutto",
-    "me lo posso permettere", "non siamo stati noi", "non sgridate i pigri, non hanno fatto niente", "non c'è da pensare, c'è da fare", "no bugs — no drama",
-    "ho imparato dagli errori, il prossimo sarà fatale", "come volevasi dimostrare", "preferisco il silenzio alla socialità", "lo sistemo dopo",
-    "not today", "molto noto in cerchie ristrette", "un po' così, un po' cosà e via in produzione", "non funziona così", "ho preso nota", "funziona!",
-    "non discuto, spiego solo perché ho ragione", "sono curioso di vedere quanto resisto", "ho risolto un problema e ne ho avuti altri sette", "in corso",
-    "perfetto e puntuale non vanno insieme", "non sono stanco, collaudo il burnout da professionista", "questo mondo mi è chiarissimo"
+    "innovazione", "tecnologia", "progresso", "sviluppo", "automazione", "design", "architettura", "sicurezza", "affidabilità", "velocità",
+    "intelligenza artificiale", "dati", "analisi", "integrazioni", "servizi cloud", "open source", "on-premise", "app mobili", "piattaforme web", "stampa 3D",
+    "modellazione", "prototipi", "qualità", "semplicità", "efficienza", "scalabilità", "crescita", "idee", "soluzioni", "futuro"
   ]
 }

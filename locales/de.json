@@ -129,17 +129,8 @@
     "schedule": "Zeitplan", "scheduleValue": "Mo–Fr, 09:00–18:00", "keep": "Aufbewahrung", "keepValue": "30 Tage", "live": "läuft", "copying": "Kopieren nach"
   },
   "phrases": [
-    "this is fine", "fragwürdig, aber okay", "er war einer aus der Tech-Welt, der Code liebte", "alles wird gut, schlimmstenfalls eben nicht",
-    "niemand hat gesagt, dass es leicht wird", "verschiebe nichts auf morgen, was du auch einfach lassen kannst", "morgen kommt nie", "warum machen wir das eigentlich?",
-    "solange es läuft, lieber nicht anfassen", "gute Menschen sind selten, passt auf mich auf", "mache ich in einer Stunde, irgendwann diese Woche", "läuft und Punkt",
-    "eine Sache von 5 Minuten", "nichts verstanden, aber sehr interessant", "wir wissen nicht, was das ist", "kein Bug, sondern ein Feature", "für Geld? ja",
-    "gib dir den Rat selbst", "das wurde gestern gebraucht", "das Problem liegt nicht auf unserer Seite", "ich habe die Woche überstanden, aber die nächste hat begonnen",
-    "gefällt mir nicht", "die Deadline war gestern", "morgen ist schon zu spät", "wir probieren alles durch, bis es läuft", "ich darf das",
-    "alles super, aber bitte noch mal neu", "verschwenden Sie nicht meine Zeit", "der Kluge lernt gern, der Dumme belehrt gern", "Korinthenkacker", "alle verstehen alles",
-    "kann ich mir leisten", "wir waren das nicht", "schimpft nicht auf Faule, sie haben nichts getan", "nicht denken, machen", "no bugs — no drama",
-    "ich habe aus Fehlern gelernt, der nächste wird fatal", "was zu beweisen war", "Schweigen ist mir lieber als Small Talk", "das repariere ich später",
-    "not today", "weithin bekannt in engen Kreisen", "irgendwie zusammengebaut und ab in Produktion", "so funktioniert das nicht", "ich habe Sie gehört", "es läuft!",
-    "ich streite nicht, ich erkläre nur, warum ich recht habe", "mal sehen, wie lange ich durchhalte", "ein Problem gelöst und sieben neue bekommen", "in Arbeit",
-    "perfekt und pünktlich geht nicht", "nicht müde, sondern beim professionellen Burnout-Test", "mir ist diese Welt völlig klar"
+    "Innovation", "Technologie", "Fortschritt", "Entwicklung", "Automatisierung", "Design", "Architektur", "Sicherheit", "Zuverlässigkeit", "Geschwindigkeit",
+    "künstliche Intelligenz", "Daten", "Analytik", "Integrationen", "Cloud-Dienste", "Open Source", "On-Premise", "mobile Apps", "Webplattformen", "3D-Druck",
+    "Modellierung", "Prototypen", "Qualität", "Einfachheit", "Effizienz", "Skalierung", "Wachstum", "Ideen", "Lösungen", "Zukunft"
   ]
 }

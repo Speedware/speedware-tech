@@ -483,9 +483,8 @@ button.btn-primary { color: #fff; }
 .marquee-track {
   display: flex;
   width: max-content;
-  animation: marquee 240s linear infinite;
+  animation: marquee 67s linear infinite;
 }
-.marquee-container:hover .marquee-track { animation-play-state: paused; }
 
 .marquee-content { display: flex; align-items: center; }
 
